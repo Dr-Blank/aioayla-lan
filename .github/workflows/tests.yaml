@@ -16,6 +16,6 @@ jobs:
       fail-fast: false
       matrix:
         python-version: ["3.12", "3.13", "3.14"]
-    uses: Dr-Blank/ha-integration-ci/.github/workflows/test.yaml@8bb8dd71791ffd3f07acbb90fea6ecbd63a03683 # v1.3.0
+    uses: Dr-Blank/ha-integration-ci/.github/workflows/test.yaml@657b130909ba2ae6777a459be017b7f19c3f894f # v1.6.0
     with:
       python-version: ${{ matrix.python-version }}
